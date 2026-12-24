@@ -1,0 +1,6 @@
+run: docker compose up --build
+test: docker compose run --rm api python -m pytest
+base_url: http://localhost:8000
+endpoints:
+  - GET /health
+# seed: add once scripts/seed.py exists
