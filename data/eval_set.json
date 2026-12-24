@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "post_id": "fox-resting-grass",
+    "correct_image": "red_fox/pexels-abdullah-dawud-589034626-17093663.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "fox-defensive",
+    "correct_image": "red_fox/pexels-travelerchitect-27046675.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "vulpes-woodland",
+    "correct_image": "red_fox/pexels-nihongraphy-22469233-11800334.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "wolf-winter",
+    "correct_image": "wolf/pexels-leon-aschemann-734730704-33456115.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "wolf-eyes",
+    "correct_image": "wolf/pexels-dsd-143941-36835951.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "wolf-resting",
+    "correct_image": "wolf/pexels-davidohboy-7516971.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "husky-exercise",
+    "correct_image": "dog/pexels-wolfart-8661623.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "shiba-walks",
+    "correct_image": "dog/pexels-valeriya-19369852.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "bear-swimming",
+    "correct_image": "bear/pexels-emrecan-dora-576914516-34799366.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "bear-climbing",
+    "correct_image": "bear/pexels-suju-24039376.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "bear-cubs",
+    "correct_image": "bear/pexels-maxime-max-2160523823-38845918.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "deer-antlers",
+    "correct_image": "deer/pexels-katya-kozlenko-133963158-15172549.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "fallow-deer",
+    "correct_image": "deer/pexels-olgalioncat-7244429.jpg",
+    "split": "tune"
+  },
+  {
+    "post_id": "roe-meadow",
+    "correct_image": "deer/pexels-edward-roets-1638191127-27626067.jpg",
+    "split": "test"
+  },
+  {
+    "post_id": "penguin-warmth",
+    "correct_image": null,
+    "split": "tune"
+  },
+  {
+    "post_id": "elephant-memory",
+    "correct_image": null,
+    "split": "test"
+  },
+  {
+    "post_id": "octopus-camouflage",
+    "correct_image": null,
+    "split": "tune"
+  },
+  {
+    "post_id": "lion-pride",
+    "correct_image": null,
+    "split": "test"
+  },
+  {
+    "post_id": "horse-grooming",
+    "correct_image": null,
+    "split": "tune"
+  },
+  {
+    "post_id": "arctic-fox",
+    "correct_image": null,
+    "split": "test"
+  }
+]
