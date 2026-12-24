@@ -45,15 +45,44 @@ Excerpt:
 ```
 
 ## Matching system
-### [ ] Embeddings stored; posts return ranked suggestions
-Not built yet.
+### [x] Embeddings stored; posts return ranked suggestions
+`GET /posts/1/images` (top 3):
+```
+match
+0.9254  red fox  red_fox/pexels-brettjordan-8650973.jpg
+0.9122  red fox  red_fox/pexels-heinrich-89263.jpg
+0.8827  red fox  red_fox/pexels-sunny67-36699093.jpg
+```
 
-### [ ] "red fox" matches "Vulpes vulpes"
-Not built yet.
+### [x] "red fox" matches "Vulpes vulpes"
+`GET /posts/3/images`, a post that never uses the word "fox" (top 3 and best wolf):
+```
+match
+0.9079  red fox  accepted
+0.8666  red fox  accepted
+0.8604  red fox  accepted
+0.8523  wolf     rejected: expected red fox, detected wolf
+```
+The guard maps "Vulpes vulpes" to "red fox" with a synonym table; ranking uses embeddings.
 
 ## Safety layer
-### [ ] Guard rejects the wolf on a fox post
-Rule passes its unit test (`test_rejects_wolf_even_when_similar`); not yet connected to the API.
+### [x] Guard rejects the wolf on a fox post
+`POST /posts/1/check` with `{"image_id": 43}`:
+```json
+{"image_id": 43, "subject": "wolf", "score": 0.8303, "accepted": false,
+ "reasons": ["Subject mismatch: expected red fox, detected wolf"]}
+```
+
+### [x] Rejections include a human-readable explanation
+See the `reasons` field above.
+
+### [x] "No confident match" with reasons
+`GET /posts/15/images` (penguin post, excerpt):
+```json
+{"result": "no confident match", "suggestions": [],
+ "rejected": [{"subject": "bear", "score": 0.7603,
+   "reasons": ["Subject mismatch: expected penguin, detected bear"]}]}
+```
 
 ### [ ] Rejections include a human-readable explanation
 Not connected to the API yet.
